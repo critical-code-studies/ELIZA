@@ -870,6 +870,7 @@ write('talks.html', page({
 
       <h2 class="yeargroup">2026</h2>
       <ul class="talklist">
+        <li><span class="when">30 November 2026</span><span class="who">Marino, M. C.</span><span class="ttl">&ldquo;Eliza&rdquo;</span><span class="meta">Talk, <a href="https://sourcecode-exhibition.softwareheritage.org" target="_blank" rel="noopener">&ldquo;Il testo nascosto&rdquo;</a> international conference, Source Code Exhibition, Universit&agrave; Roma Tre, Rome</span></li>
         <li><span class="when">9 November 2026</span><span class="who">Marino, M. C. &amp; Weil, P.</span><span class="ttl"><a href="https://la.re-publica.com/de/session/inventing-eliza-how-first-chatbot-shaped-future-ai" target="_blank" rel="noopener">&ldquo;Inventing ELIZA: How the First Chatbot Shaped the Future of AI&rdquo;</a></span><span class="meta">Talk, re:publica Los Angeles, Democracy &amp; Innovation track, 15:30&ndash;15:50</span></li>
         <li>
           <div class="talk-shots talk-side">
