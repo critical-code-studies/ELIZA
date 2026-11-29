@@ -871,7 +871,7 @@ write('talks.html', page({
       <h2 class="yeargroup">2026</h2>
       <ul class="talklist">
         <li>
-          <div class="talk-shots talk-side">
+          <div class="talk-shots talk-side talk-tall">
             <figure><a target="_blank" rel="noopener" href="assets/images/roma-tre-testo-nascosto-poster.jpg"><img src="assets/images/roma-tre-testo-nascosto-poster.jpg" alt="Poster for the international conference Il testo nascosto, Source Code Exhibition, Aula Magna, Universit&agrave; Roma Tre, 30 November 2026, with the programme and the 1965 ELIZA listing" loading="lazy"></a><figcaption>The conference poster.</figcaption></figure>
           </div>
           <span class="when">30 November 2026</span><span class="who">Marino, M. C.</span><span class="ttl">&ldquo;Eliza&rdquo;</span><span class="meta">Talk, <a href="https://sourcecode-exhibition.softwareheritage.org" target="_blank" rel="noopener">&ldquo;Il testo nascosto&rdquo;</a> international conference, Source Code Exhibition, Universit&agrave; Roma Tre, Rome</span>
