@@ -2,6 +2,10 @@
 
 Changes to the ELIZA research bench (`research/`). The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`); this file records the versions published, newest first.
 
+## 0.2.3 (2026-11-29)
+
+- The kit at 1.9.15: a preview card for links to the bench, and the test page leaves the bench's loans alone.
+
 ## 0.2.2 (2026-11-08)
 
 - The kit at 1.8.27: a tidier To read toolbar, and reactions shown as the annotations show them.
