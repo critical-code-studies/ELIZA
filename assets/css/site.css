@@ -767,6 +767,7 @@ h3 { font-family: var(--mono); font-weight: 700; font-size: 1.05rem; color: var(
 .talklist li { display: flow-root; }
 .talk-shots.talk-side { display: block; float: right; width: calc((100% - 1.8rem) / 3); margin: 0.25rem 0 0.8rem 2.5rem; }
 dialog.lightbox { border: 1px solid var(--line-soft); border-radius: 6px; background: var(--bg); color: var(--ink); padding: 1rem; max-width: min(92vw, 1100px); max-height: 92vh; overflow: auto; }
+dialog.lightbox:not([open]) { display: none; }   /* the blog's .lightbox sets display: flex, which would keep a closed dialog on screen */
 dialog.lightbox::backdrop { background: rgba(0, 0, 0, 0.78); }
 dialog.lightbox figure { margin: 0; }
 dialog.lightbox img { display: block; max-width: 100%; max-height: calc(92vh - 5rem); width: auto; height: auto; margin: 0 auto; }
